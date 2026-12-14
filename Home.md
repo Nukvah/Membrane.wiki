@@ -10,6 +10,8 @@ Debian are the targets; Android may follow, macOS is not planned.
 
 ## Working on Membrane
 
+*   [Handoff](Handoff): start here. Where the project stands, the rules, how changes are
+    judged and released, and what is next.
 *   [Build and run](Build-and-run): building from source, command-line options and where
     settings and downloads live.
 *   [Development](Development): environment variables, local test swarms, interop tests and
